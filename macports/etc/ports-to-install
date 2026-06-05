@@ -143,7 +143,7 @@ util-linux
 uv
 vegeta
 vim +huge +lua +python313 +ruby33 +x11
-vlc
+#vlc
 youtube-dl +ffmpeg +python313
 watch
 webp
@@ -158,3 +158,4 @@ zsh-completions
 zsh-history-substring-search
 zsh-syntax-highlighting
 zsh-templates-osx
+zstd
