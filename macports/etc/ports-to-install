@@ -13,12 +13,13 @@ bottom
 btop
 broot
 #cadaver
+calc
 cargo
 cheat
 choose
-clang-18 +analyzer
 clang-19 +analyzer
 clang-21 +analyzer
+clang-22 +analyzer
 clang_select
 cmake +docs +python311
 colordiff
@@ -77,9 +78,9 @@ jq
 just
 kitty
 lftp
-llvm-18
 llvm-19
 llvm-21
+llvm-22
 llvm_select
 lsd
 lua54
@@ -88,6 +89,7 @@ MacVim +huge +lua +python313 +ruby33
 mc +ncurses +sftp
 mcfly
 md5sha1sum
+moor
 moreutils +doc
 most
 mtr
@@ -145,6 +147,7 @@ vegeta
 vim +huge +lua +python313 +ruby33 +x11
 #vlc
 youtube-dl +ffmpeg +python313
+yt-dlp +ffmpeg +python313
 watch
 webp
 wget +ssl
